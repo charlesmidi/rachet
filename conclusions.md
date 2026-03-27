@@ -13,6 +13,13 @@
 - The evidence for a durable 'ratchet' is weaker. The first peace-talks post produced a large move, but later positive statements did not reliably extend that pattern.
 - Oil appears more mechanically sensitive than equity futures, which is consistent with the conflict running through energy infrastructure and the Strait of Hormuz.
 
+## Reading The P-Values
+
+- `p_two` in the results table is a two-sided p-value for one event window. It asks how surprising a move at least that large would be, in either direction, relative to recent intraday volatility.
+- Smaller `p_two` means the move looks unusual for that instrument and window. Larger `p_two` means the move is well within normal intraday noise.
+- For bounded events, `p_two_low` and `p_two_high` give the range across the earliest and latest plausible market-receipt times. This is not one precise p-value; it is a timing-sensitive uncertainty band.
+- The summary's sign-test p-value is different. It is a small-sample directional test across the exact Trump-positive events, not a significance test for any single row.
+
 ## Caveats
 
 - Denial timing remains the weakest part of the dataset. One key denial is bounded, not exact.
